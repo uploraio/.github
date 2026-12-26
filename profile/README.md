@@ -18,7 +18,8 @@ Discord, Tumblr, WordPress and Slack.
 
 ## For everyone else
 
-[Chrome extension](https://chromewebstore.google.com/detail/uplora/lbkhfbmmhihmnjahahflknkjmejchkpd) ·
+[Chrome](https://chromewebstore.google.com/detail/uplora/lbkhfbmmhihmnjahahflknkjmejchkpd) and
+[Firefox](https://addons.mozilla.org/firefox/addon/uplora/) extension ·
 [Google Calendar, Apple Calendar and Outlook](https://uplora.io/integrations/google-calendar) ·
 [Google Drive and Dropbox](https://uplora.io/integrations/google-drive) ·
 [On your phone and computer](https://uplora.io/apps) · [Free tools](https://uplora.io/tools)
